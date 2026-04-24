@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  text-align: center;
+  margin: 0;
+  padding: 30px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.toggle {
+  display: inline-flex;
+  background: #e5e7eb;
+  border-radius: 30px;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+.toggle span {
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toggle .active {
+  background: #2d6cdf;
+  color: white;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 260px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+  text-align: left;
+  position: relative;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.recommended {
+  transform: scale(1.1);
+  border: 2px solid #2d6cdf;
+  z-index: 2;
+}
+
+.recommended-top {
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  background: #1e2a5a;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  border-radius: 10px 10px 0 0;
+  font-size: 14px;
+}
+
+.tag {
+  display: inline-block;
+  background: #dbeafe;
+  color: #2563eb;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px 0;
+}
+
+h2 span {
+  font-size: 14px;
+  color: gray;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2d6cdf;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1f4bb8;
+}
